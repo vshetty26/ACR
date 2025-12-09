@@ -19,7 +19,7 @@ import Footer from './components/Footer';
 function App() {
   return (
     <Router>
-      <div className="bg-white min-h-screen font-sans">
+      <div className="bg-gradient-to-b from-primary-bg to-secondary-bg min-h-screen font-sans text-clean-white">
         <Navbar />
         <Routes>
           <Route path="/" element={<Home />} />
