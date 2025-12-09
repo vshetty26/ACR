@@ -81,7 +81,7 @@ const RegularService = () => {
                     {services.map((service, index) => (
                         <div
                             key={index}
-                            className={`bg-secondary-bg rounded-2xl shadow-lg border-t-8 ${service.color} overflow-hidden transform transition-all duration-500 hover:scale-105 hover:shadow-2xl hover:-translate-y-2 flex flex-col group`}
+                            className={`bg-white rounded-2xl shadow-lg border-t-8 ${service.color} overflow-hidden transform transition-all duration-500 hover:scale-105 hover:shadow-2xl hover:-translate-y-2 flex flex-col group`}
                         >
                             {service.recommended && (
                                 <div className="absolute top-0 right-0 bg-soft-highlight text-primary-bg text-xs font-bold px-3 py-1 rounded-bl-lg uppercase tracking-wider z-10 shadow-md">
@@ -96,25 +96,25 @@ const RegularService = () => {
                             </div>
 
                             <div className="p-8 flex-col flex flex-grow">
-                                <h3 className="text-2xl font-bold text-clean-white mb-2 font-heading tracking-wide group-hover:text-soft-highlight transition-colors">{service.title}</h3>
-                                <div className="text-4xl font-extrabold text-clean-white mb-6">{service.price}</div>
+                                <h3 className="text-2xl font-bold text-gray-900 mb-2 font-heading tracking-wide group-hover:text-soft-highlight transition-colors">{service.title}</h3>
+                                <div className="text-4xl font-extrabold text-primary-bg mb-6">{service.price}</div>
 
                                 <div className="space-y-4 mb-8 flex-grow">
-                                    <div className="flex items-start text-sm text-text-secondary">
+                                    <div className="flex items-start text-sm text-gray-600">
                                         <span className="mr-2 text-lg">⏱️</span> <span className="pt-0.5">{service.time}</span>
                                     </div>
-                                    <div className="flex items-start text-sm text-text-secondary">
+                                    <div className="flex items-start text-sm text-gray-600">
                                         <span className="mr-2 text-lg">🛡️</span> <span className="pt-0.5">{service.warranty}</span>
                                     </div>
-                                    <div className="flex items-start text-sm text-text-secondary">
+                                    <div className="flex items-start text-sm text-gray-600">
                                         <span className="mr-2 text-lg">📅</span> <span className="pt-0.5">{service.frequency}</span>
                                     </div>
 
-                                    <hr className="border-white/10 my-4" />
+                                    <hr className="border-gray-200 my-4" />
 
                                     <ul className="space-y-3">
                                         {service.features.map((feature, idx) => (
-                                            <li key={idx} className="flex items-center text-sm text-text-secondary transition-transform duration-300 hover:translate-x-1">
+                                            <li key={idx} className="flex items-center text-sm text-gray-600 transition-transform duration-300 hover:translate-x-1">
                                                 <span className="w-1.5 h-1.5 bg-green-500 rounded-full mr-3 flex-shrink-0"></span>
                                                 {feature}
                                             </li>

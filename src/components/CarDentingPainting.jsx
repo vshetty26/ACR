@@ -63,12 +63,12 @@ const CarDentingPainting = () => {
                             <div className="absolute inset-0 bg-white/5 backdrop-blur-sm rounded-3xl transform rotate-3 group-hover:rotate-1 transition-transform duration-500 border border-white/10"></div>
 
                             {/* Main Content Card */}
-                            <div className="relative bg-secondary-bg rounded-3xl p-6 h-full flex flex-col border border-white/10 hover:border-soft-highlight/50 transition-colors duration-300">
+                            <div className="relative bg-white rounded-3xl p-6 h-full flex flex-col border border-gray-100 hover:border-soft-highlight/50 transition-colors duration-300 shadow-xl">
 
                                 {/* Image Container (Overlapping) */}
                                 <div className="relative -mt-16 mb-6 mx-auto w-48 h-48">
                                     <div className="absolute inset-0 bg-soft-highlight rounded-2xl transform rotate-6 opacity-80 group-hover:rotate-12 transition-transform duration-500"></div>
-                                    <div className="absolute inset-0 bg-primary-bg rounded-2xl transform -rotate-3 overflow-hidden border-4 border-secondary-bg group-hover:rotate-0 transition-transform duration-500">
+                                    <div className="absolute inset-0 bg-white rounded-2xl transform -rotate-3 overflow-hidden border-4 border-white group-hover:rotate-0 transition-transform duration-500 shadow-md">
                                         <img
                                             src={service.image}
                                             alt={service.title}
@@ -79,24 +79,24 @@ const CarDentingPainting = () => {
 
                                 {/* Text Content */}
                                 <div className="text-center flex-grow">
-                                    <h3 className="text-2xl font-bold text-clean-white mb-2 font-heading tracking-wide group-hover:text-soft-highlight transition-colors">{service.title}</h3>
-                                    <div className="text-3xl font-extrabold text-clean-white mb-4">{service.price}</div>
+                                    <h3 className="text-2xl font-bold text-gray-900 mb-2 font-heading tracking-wide group-hover:text-soft-highlight transition-colors">{service.title}</h3>
+                                    <div className="text-3xl font-extrabold text-primary-bg mb-4">{service.price}</div>
 
-                                    <div className="space-y-2 mb-6 text-sm text-text-secondary">
+                                    <div className="space-y-2 mb-6 text-sm text-gray-600">
                                         <p>⏱️ {service.time}</p>
                                         <p>🛡️ {service.warranty}</p>
                                     </div>
 
-                                    <div className="text-left bg-black/20 p-4 rounded-xl mb-6">
+                                    <div className="text-left bg-gray-50 p-4 rounded-xl mb-6 border border-gray-100">
                                         <ul className="space-y-2">
                                             {(service.features || defaultFeatures).slice(0, 3).map((feature, idx) => (
-                                                <li key={idx} className="flex items-start text-xs text-text-secondary">
+                                                <li key={idx} className="flex items-start text-xs text-gray-600">
                                                     <span className="text-soft-highlight mr-2">✓</span>
                                                     {feature}
                                                 </li>
                                             ))}
                                             {(service.features || defaultFeatures).length > 3 && (
-                                                <li className="text-xs text-gray-500 italic pl-5">
+                                                <li className="text-xs text-gray-400 italic pl-5">
                                                     + {(service.features || defaultFeatures).length - 3} more
                                                 </li>
                                             )}
@@ -104,7 +104,7 @@ const CarDentingPainting = () => {
                                     </div>
                                 </div>
 
-                                <button className="w-full py-3 rounded-xl font-bold uppercase tracking-widest bg-clean-white text-primary-bg hover:bg-soft-highlight transition-colors shadow-lg transform active:scale-95">
+                                <button className="w-full py-3 rounded-xl font-bold uppercase tracking-widest bg-primary-bg text-clean-white hover:bg-black transition-colors shadow-lg transform active:scale-95">
                                     Select Your Car
                                 </button>
                             </div>

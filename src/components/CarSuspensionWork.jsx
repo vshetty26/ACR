@@ -176,15 +176,15 @@ const CarSuspensionWork = () => {
 
             {/* Content Cards for Mobile / Detail Below on Desktop */}
             <div key={activeService.title} className="w-full max-w-4xl mx-auto mt-8 md:-mt-10 relative z-30 animate-fade-in-up">
-                <div className="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-6 md:p-10 text-left shadow-2xl">
-                    <div className="flex flex-col md:flex-row justify-between items-start mb-6 border-b border-white/10 pb-6">
+                <div className="bg-white rounded-3xl p-6 md:p-10 text-left shadow-2xl border border-gray-100">
+                    <div className="flex flex-col md:flex-row justify-between items-start mb-6 border-b border-gray-200 pb-6">
                         <div>
-                            <h2 className="text-3xl font-bold font-heading mb-2 text-clean-white">{activeService.title}</h2>
-                            <p className="text-text-secondary italic text-sm">{activeService.recommendation}</p>
+                            <h2 className="text-3xl font-bold font-heading mb-2 text-gray-900">{activeService.title}</h2>
+                            <p className="text-gray-500 italic text-sm">{activeService.recommendation}</p>
                         </div>
                         <div className="mt-4 md:mt-0 text-right">
-                            <div className="text-4xl font-extrabold text-soft-highlight">{activeService.price}</div>
-                            <div className="text-sm text-text-secondary mt-1">
+                            <div className="text-4xl font-extrabold text-primary-bg">{activeService.price}</div>
+                            <div className="text-sm text-gray-500 mt-1">
                                 {activeService.time} | {activeService.warranty}
                             </div>
                         </div>
@@ -192,14 +192,14 @@ const CarSuspensionWork = () => {
 
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
                         {activeService.features.map((feature, idx) => (
-                            <div key={idx} className="flex items-center text-text-secondary">
-                                <span className="w-6 h-6 rounded-full bg-soft-highlight/20 text-soft-highlight flex items-center justify-center text-xs mr-3">✓</span>
+                            <div key={idx} className="flex items-center text-gray-700">
+                                <span className="w-6 h-6 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center text-xs mr-3">✓</span>
                                 {feature}
                             </div>
                         ))}
                     </div>
 
-                    <button className="w-full py-4 rounded-xl font-bold uppercase tracking-widest bg-clean-white text-primary-bg hover:bg-soft-highlight hover:text-white transition-all shadow-lg">
+                    <button className="w-full py-4 rounded-xl font-bold uppercase tracking-widest bg-primary-bg text-white hover:bg-black transition-all shadow-lg">
                         Select Your Car
                     </button>
                 </div>

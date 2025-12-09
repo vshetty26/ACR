@@ -3,20 +3,22 @@ import { Link } from 'react-router-dom';
 
 const Navbar = () => {
     return (
-        <div className="w-full flex flex-col font-condensed sticky top-0 z-50">
+        <>
             {/* Top Bar - Darker for contrast */}
-            <div className="bg-[#212428] w-full py-2 px-4 text-center border-b border-white/5 overflow-hidden relative z-50">
-                <div className="text-gray-400 font-medium text-xs md:text-sm tracking-wide flex justify-center space-x-4 uppercase animate-marquee md:animate-none whitespace-nowrap">
-                    <span>📞 Call For Book: 9810446692</span>
-                    <span className="hidden md:inline text-white/20">|</span>
-                    <span>✉️ support@autocarrepair.in</span>
-                    <span className="hidden md:inline text-white/20">|</span>
-                    <span>📍 Unit-1 Plot No 29 & 30, Sector 34, Gurugram</span>
+            <div className="w-full flex flex-col font-condensed">
+                <div className="bg-[#212428] w-full py-2 px-4 text-center border-b border-white/5 overflow-hidden relative z-50">
+                    <div className="text-gray-400 font-medium text-xs md:text-sm tracking-wide flex justify-center space-x-4 uppercase animate-marquee md:animate-none whitespace-nowrap">
+                        <span>📞 Call For Book: 9810446692</span>
+                        <span className="hidden md:inline text-white/20">|</span>
+                        <span>✉️ support@autocarrepair.in</span>
+                        <span className="hidden md:inline text-white/20">|</span>
+                        <span>📍 Unit-1 Plot No 29 & 30, Sector 34, Gurugram</span>
+                    </div>
                 </div>
             </div>
 
             {/* Main Nav - Slightly lighter/gradient to stand out from body */}
-            <nav className="w-full bg-gradient-to-r from-[#2F3338] to-[#363A3F] relative z-40 shadow-2xl border-b border-white/5">
+            <nav className="w-full bg-gradient-to-r from-[#2F3338] to-[#363A3F] sticky top-0 z-50 shadow-2xl border-b border-white/5 font-condensed">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="flex justify-between items-center h-24">
                         {/* Logo Section */}
@@ -78,7 +80,7 @@ const Navbar = () => {
                     </div>
                 </div>
             </nav>
-        </div>
+        </>
     );
 };
 

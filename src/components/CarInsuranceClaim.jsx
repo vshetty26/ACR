@@ -67,41 +67,41 @@ const CarInsuranceClaim = () => {
                 {/* Services Split */}
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8 w-full max-w-6xl">
                     {services.map((service, idx) => (
-                        <div key={idx} className="group relative bg-secondary-bg border-2 border-neutral-accent/50 p-1 hover:border-soft-highlight transition-colors duration-300">
+                        <div key={idx} className="group relative bg-white border-2 border-gray-200 p-1 hover:border-soft-highlight transition-colors duration-300 shadow-xl">
                             {/* Tape Corners */}
                             <div className="absolute -top-2 -left-2 w-16 h-8 bg-neutral-accent transform -rotate-45 z-30 shadow-md"></div>
                             <div className="absolute -bottom-2 -right-2 w-16 h-8 bg-neutral-accent transform -rotate-45 z-30 shadow-md"></div>
 
                             {/* Inner Content */}
-                            <div className="h-full bg-primary-bg/50 p-8 relative overflow-hidden">
+                            <div className="h-full bg-white/50 p-8 relative overflow-hidden">
                                 {/* Visual Image Background */}
-                                <div className="absolute inset-0 opacity-20 filter grayscale contrast-125 group-hover:opacity-10 transition-opacity">
+                                <div className="absolute inset-0 opacity-10 filter grayscale contrast-125 group-hover:opacity-5 transition-opacity">
                                     <img src="/broken_glass_base.png" alt="Crash" className="w-full h-full object-cover" />
                                 </div>
 
                                 <div className="relative z-10 flex flex-col h-full">
-                                    <h2 className="text-3xl font-black text-soft-highlight mb-2 uppercase italic">{service.title}</h2>
-                                    <div className="text-4xl font-bold text-clean-white mb-4 bg-soft-highlight/20 inline-block px-4 py-1 transform -skew-x-12 origin-left border-l-4 border-clean-white">
+                                    <h2 className="text-3xl font-black text-primary-bg mb-2 uppercase italic">{service.title}</h2>
+                                    <div className="text-4xl font-bold text-gray-900 mb-4 bg-gray-100 inline-block px-4 py-1 transform -skew-x-12 origin-left border-l-4 border-primary-bg">
                                         {service.price}
                                     </div>
 
-                                    <p className="text-gray-300 mb-6 font-bold">{service.description}</p>
+                                    <p className="text-gray-600 mb-6 font-bold">{service.description}</p>
 
                                     <div className="flex-grow space-y-3 mb-8">
                                         {service.features.map((feature, i) => (
-                                            <div key={i} className="flex items-center text-sm font-bold text-text-secondary">
-                                                <span className="text-soft-highlight mr-3 text-lg">⚠</span>
+                                            <div key={i} className="flex items-center text-sm font-bold text-gray-700">
+                                                <span className="text-red-500 mr-3 text-lg">⚠</span>
                                                 {feature}
                                             </div>
                                         ))}
                                     </div>
 
                                     <div className="space-y-4">
-                                        <div className="flex justify-between items-center text-sm font-bold text-neutral-accent/80">
+                                        <div className="flex justify-between items-center text-sm font-bold text-gray-500">
                                             <span>EST. DOWNTIME</span>
-                                            <span className="bg-neutral-accent/20 px-2 py-1 rounded">{service.time}</span>
+                                            <span className="bg-gray-100 px-2 py-1 rounded">{service.time}</span>
                                         </div>
-                                        <button className="w-full bg-soft-highlight hover:bg-neutral-accent text-primary-bg font-black uppercase py-4 tracking-widest text-lg shadow-lg hover:shadow-soft-highlight/50 transition-all clip-path-slant">
+                                        <button className="w-full bg-primary-bg hover:bg-black text-white font-black uppercase py-4 tracking-widest text-lg shadow-lg hover:shadow-xl transition-all clip-path-slant">
                                             Initiate Rescue
                                         </button>
                                     </div>

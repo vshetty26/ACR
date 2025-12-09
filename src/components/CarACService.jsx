@@ -92,22 +92,22 @@ const CarACService = () => {
                             </div>
 
                             {/* Reveal Content (Slides up on hover) */}
-                            <div className="absolute bottom-0 left-0 w-full bg-secondary-bg bg-opacity-95 backdrop-blur-md p-8 transform translate-y-full transition-transform duration-500 group-hover:translate-y-0 z-20 rounded-t-3xl">
+                            <div className="absolute bottom-0 left-0 w-full bg-white bg-opacity-95 backdrop-blur-md p-8 transform translate-y-full transition-transform duration-500 group-hover:translate-y-0 z-20 rounded-t-3xl text-left">
                                 <div className="flex flex-col h-full">
-                                    <div className="text-sm font-bold text-gray-400 uppercase tracking-wider mb-4 text-center">Package Details</div>
+                                    <div className="text-sm font-bold text-gray-500 uppercase tracking-wider mb-4 text-center">Package Details</div>
 
                                     <div className="space-y-3 mb-6">
-                                        <div className="flex items-start text-xs text-text-secondary">
-                                            <span className="mr-2 font-bold">🛡️ Warranty:</span> {service.warranty}
+                                        <div className="flex items-start text-xs text-gray-600">
+                                            <span className="mr-2 font-bold text-gray-800">🛡️ Warranty:</span> {service.warranty}
                                         </div>
-                                        <div className="flex items-start text-xs text-text-secondary">
-                                            <span className="mr-2 font-bold">📅 Frequency:</span> {service.frequency}
+                                        <div className="flex items-start text-xs text-gray-600">
+                                            <span className="mr-2 font-bold text-gray-800">📅 Frequency:</span> {service.frequency}
                                         </div>
                                     </div>
 
                                     <ul className="space-y-2 mb-6">
                                         {service.features.map((feature, idx) => (
-                                            <li key={idx} className="flex items-center text-sm text-clean-white font-medium">
+                                            <li key={idx} className="flex items-center text-sm text-gray-800 font-medium">
                                                 <span className={`w-2 h-2 rounded-full mr-3 bg-gradient-to-br ${service.color}`}></span>
                                                 {feature}
                                             </li>

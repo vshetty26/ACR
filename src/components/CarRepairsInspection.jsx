@@ -117,29 +117,29 @@ const CarRepairsInspection = () => {
                     {filteredServices.map((service, idx) => (
                         <div
                             key={idx}
-                            className="border border-white/10 bg-secondary-bg hover:bg-white/5 rounded-lg p-4 transition-all group hover:border-soft-highlight/50 relative overflow-hidden"
+                            className="border border-gray-200 bg-white hover:bg-gray-50 rounded-lg p-4 transition-all group hover:border-soft-highlight relative overflow-hidden shadow-sm"
                             onMouseEnter={() => setScannedService(service)}
                         >
                             <div className="flex justify-between items-start mb-2">
-                                <h3 className="text-lg font-bold text-soft-highlight group-hover:text-clean-white">{service.title}</h3>
-                                <span className="text-clean-white font-bold bg-primary-bg/50 px-2 py-1 rounded text-sm">{service.price}</span>
+                                <h3 className="text-lg font-bold text-gray-900 group-hover:text-primary-bg">{service.title}</h3>
+                                <span className="text-white font-bold bg-primary-bg px-2 py-1 rounded text-sm">{service.price}</span>
                             </div>
 
-                            <div className="text-xs text-text-secondary mb-3 font-semibold uppercase">
+                            <div className="text-xs text-gray-500 mb-3 font-semibold uppercase">
                                 Est. Repair Time: {service.time}
                             </div>
 
-                            <div className="grid grid-cols-2 gap-2 text-xs text-text-secondary font-mono">
+                            <div className="grid grid-cols-2 gap-2 text-xs text-gray-600 font-mono">
                                 {service.check.slice(0, 4).map((item, i) => (
                                     <div key={i} className="flex items-center">
-                                        <span className="w-1.5 h-1.5 bg-soft-highlight rounded-full mr-2"></span>
+                                        <span className="w-1.5 h-1.5 bg-blue-500 rounded-full mr-2"></span>
                                         {item}
                                     </div>
                                 ))}
                                 {service.check.length > 4 && <div>...and more</div>}
                             </div>
 
-                            <button className="mt-4 w-full py-2 border border-soft-highlight/30 text-soft-highlight uppercase text-xs tracking-widest hover:bg-soft-highlight hover:text-primary-bg transition-colors">
+                            <button className="mt-4 w-full py-2 border border-blue-500 text-blue-600 uppercase text-xs tracking-widest hover:bg-blue-600 hover:text-white transition-colors">
                                 Initiate Repair Protocol
                             </button>
                         </div>

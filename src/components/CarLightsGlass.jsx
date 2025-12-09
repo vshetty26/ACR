@@ -217,30 +217,30 @@ const CarLightsGlass = () => {
                                         </div>
                                     </div>
 
-                                    <div className="bg-secondary-bg p-8 rounded-3xl shadow-xl border border-white/10 hover:shadow-2xl transition-shadow relative overflow-hidden">
+                                    <div className="bg-white p-8 rounded-3xl shadow-xl border border-gray-100 hover:shadow-2xl transition-shadow relative overflow-hidden">
                                         {/* Decorative Number */}
-                                        <div className="absolute top-0 right-0 p-6 opacity-5 font-black text-8xl text-primary-navy select-none">
+                                        <div className="absolute top-0 right-0 p-6 opacity-10 font-black text-8xl text-gray-300 select-none">
                                             {services.indexOf(service) + 1}
                                         </div>
 
                                         <div className="relative z-10">
                                             <div className="flex justify-between items-start mb-6">
-                                                <h3 className="text-2xl md:text-3xl font-bold text-clean-white font-heading pr-8">{service.title}</h3>
-                                                <div className="text-2xl font-bold text-soft-highlight">{service.price}</div>
+                                                <h3 className="text-2xl md:text-3xl font-bold text-gray-900 font-heading pr-8">{service.title}</h3>
+                                                <div className="text-2xl font-bold text-primary-bg">{service.price}</div>
                                             </div>
 
                                             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
                                                 {service.features.map((feature, idx) => (
                                                     <div key={idx} className="flex items-start">
-                                                        <div className="w-5 h-5 rounded-full bg-green-100/10 flex items-center justify-center mr-3 mt-0.5 flex-shrink-0">
-                                                            <span className="text-green-400 text-xs">✓</span>
+                                                        <div className="w-5 h-5 rounded-full bg-green-100 flex items-center justify-center mr-3 mt-0.5 flex-shrink-0">
+                                                            <span className="text-green-600 text-xs">✓</span>
                                                         </div>
-                                                        <span className="text-text-secondary text-sm font-medium">{feature}</span>
+                                                        <span className="text-gray-600 text-sm font-medium">{feature}</span>
                                                     </div>
                                                 ))}
                                             </div>
 
-                                            <button className="w-full md:w-auto px-6 py-3 border-2 border-clean-white text-clean-white font-bold rounded-xl hover:bg-clean-white hover:text-primary-bg transition-colors uppercase tracking-wider text-sm">
+                                            <button className="w-full md:w-auto px-6 py-3 border-2 border-primary-bg text-primary-bg font-bold rounded-xl hover:bg-primary-bg hover:text-white transition-colors uppercase tracking-wider text-sm">
                                                 Select Your Car
                                             </button>
                                         </div>

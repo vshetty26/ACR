@@ -180,21 +180,21 @@ const CarCareDetailing = () => {
                     </h1>
 
                     {/* Glass Card for Details */}
-                    <div className="bg-secondary-bg/10 backdrop-blur-md rounded-2xl p-8 border border-white/20 max-w-2xl mx-auto shadow-2xl">
-                        <div className="flex flex-col md:flex-row justify-between items-center mb-6 border-b border-white/10 pb-6">
+                    <div className="bg-white/90 backdrop-blur-md rounded-2xl p-8 border border-white/40 max-w-2xl mx-auto shadow-2xl">
+                        <div className="flex flex-col md:flex-row justify-between items-center mb-6 border-b border-gray-200 pb-6">
                             <div className="text-center md:text-left mb-4 md:mb-0">
-                                <div className="text-3xl font-bold text-clean-white">{currentService.price}</div>
-                                <div className="text-text-secondary text-sm mt-1">Estimating Time: {currentService.time}</div>
+                                <div className="text-3xl font-bold text-gray-900">{currentService.price}</div>
+                                <div className="text-gray-600 text-sm mt-1">Estimating Time: {currentService.time}</div>
                             </div>
-                            <button className="px-8 py-3 bg-clean-white text-primary-bg font-bold rounded-full hover:bg-soft-highlight hover:text-primary-bg transition-colors uppercase tracking-wider text-sm shadow-lg">
+                            <button className="px-8 py-3 bg-primary-bg text-white font-bold rounded-full hover:bg-black transition-colors uppercase tracking-wider text-sm shadow-lg">
                                 Select Your Car
                             </button>
                         </div>
 
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-left">
                             {currentService.features.map((feature, idx) => (
-                                <div key={idx} className="flex items-center text-text-secondary text-sm">
-                                    <span className="w-1.5 h-1.5 bg-soft-highlight rounded-full mr-3 flex-shrink-0"></span>
+                                <div key={idx} className="flex items-center text-gray-700 text-sm">
+                                    <span className="w-1.5 h-1.5 bg-blue-500 rounded-full mr-3 flex-shrink-0"></span>
                                     {feature}
                                 </div>
                             ))}

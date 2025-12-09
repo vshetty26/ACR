@@ -18,7 +18,6 @@ const CarEmergencyServices = () => {
                 "Safety Precautions",
                 "Assessment of Battery Condition"
             ],
-            icon: "⚡",
             image: "/emergency_battery.png"
         },
         {
@@ -34,7 +33,6 @@ const CarEmergencyServices = () => {
                 "Secure Vehicle",
                 "Wheel Alignment"
             ],
-            icon: "🚜",
             image: "/emergency_tow_wheel.png"
         },
         {
@@ -50,7 +48,6 @@ const CarEmergencyServices = () => {
                 "Proper Alignment",
                 "Inspect Tow Points"
             ],
-            icon: "🚛",
             image: "/emergency_tow_flatbed.png"
         }
     ];
@@ -93,33 +90,28 @@ const CarEmergencyServices = () => {
                     {services.map((service, index) => (
                         <div
                             key={index}
-                            className={`bg-secondary-bg rounded-3xl p-0 transition-all duration-300 relative overflow-hidden group border-2 flex flex-col ${hoveredService === index ? 'border-soft-highlight shadow-xl shadow-gray-700 transform -translate-y-2' : 'border-white/5 shadow-lg'}`}
+                            className={`bg-white rounded-3xl p-0 transition-all duration-300 relative overflow-hidden group border-2 flex flex-col ${hoveredService === index ? 'border-soft-highlight shadow-xl shadow-gray-400 transform -translate-y-2' : 'border-gray-100 shadow-lg'}`}
                             onMouseEnter={() => setHoveredService(index)}
                             onMouseLeave={() => setHoveredService(null)}
                         >
                             {/* Service Status Indicator */}
-                            <div className="absolute top-4 right-4 z-20 flex items-center space-x-2 bg-secondary-bg/90 backdrop-blur-sm px-3 py-1 rounded-full shadow-sm">
+                            <div className="absolute top-4 right-4 z-20 flex items-center space-x-2 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full shadow-sm">
                                 <span className={`w-2 h-2 rounded-full ${hoveredService === index ? 'bg-red-500 animate-ping' : 'bg-green-500'}`}></span>
                                 <span className="text-xs font-bold text-gray-500 uppercase">Active</span>
                             </div>
 
-                            {/* Image Section */}
-                            <div className="h-48 w-full relative overflow-hidden bg-primary-bg">
+                            <div className="h-48 w-full relative overflow-hidden bg-gray-100">
                                 <img
                                     src={service.image}
                                     alt={service.title}
                                     className="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-110"
                                 />
-                                <div className="absolute inset-0 bg-gradient-to-t from-primary-bg via-transparent to-transparent"></div>
-                                {/* Icon Overlay */}
-                                <div className={`absolute -bottom-6 left-8 w-14 h-14 rounded-2xl flex items-center justify-center text-2xl shadow-lg transition-colors z-10 ${hoveredService === index ? 'bg-soft-highlight text-primary-bg' : 'bg-primary-bg text-text-secondary border border-white/10'}`}>
-                                    {service.icon}
-                                </div>
+                                <div className="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-transparent opacity-40"></div>
                             </div>
 
                             <div className="p-8 pt-10 flex flex-col flex-grow">
-                                <h3 className="text-2xl font-bold text-clean-white mb-2">{service.title}</h3>
-                                <div className="text-sm font-semibold text-text-secondary mb-6 flex items-center">
+                                <h3 className="text-2xl font-bold text-gray-900 mb-2">{service.title}</h3>
+                                <div className="text-sm font-semibold text-gray-600 mb-6 flex items-center">
                                     <span className="mr-2">⏱ {service.time}</span>
                                     <span className="w-1 h-1 bg-gray-300 rounded-full mx-2"></span>
                                     <span>{service.note}</span>
@@ -127,14 +119,14 @@ const CarEmergencyServices = () => {
 
                                 <div className="mt-auto">
                                     <div className="flex justify-between items-end mb-6">
-                                        <div className="text-sm text-text-secondary font-bold uppercase">Estimated Cost</div>
-                                        <div className="text-3xl font-black text-clean-white">{service.price}</div>
+                                        <div className="text-sm text-gray-500 font-bold uppercase">Estimated Cost</div>
+                                        <div className="text-3xl font-black text-primary-bg">{service.price}</div>
                                     </div>
 
                                     <ul className="space-y-3 mb-8">
                                         {service.features.slice(0, 3).map((feature, i) => (
-                                            <li key={i} className="flex items-start text-sm text-text-secondary">
-                                                <svg className="w-5 h-5 text-green-400 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <li key={i} className="flex items-start text-sm text-gray-600">
+                                                <svg className="w-5 h-5 text-green-500 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7"></path>
                                                 </svg>
                                                 {feature}
@@ -142,7 +134,7 @@ const CarEmergencyServices = () => {
                                         ))}
                                     </ul>
 
-                                    <button className={`w-full py-4 rounded-xl font-bold uppercase tracking-widest transition-all ${hoveredService === index ? 'bg-soft-highlight text-primary-bg shadow-lg' : 'bg-primary-bg text-text-secondary hover:bg-black/50'}`}>
+                                    <button className={`w-full py-4 rounded-xl font-bold uppercase tracking-widest transition-all ${hoveredService === index ? 'bg-soft-highlight text-primary-bg shadow-lg' : 'bg-primary-bg text-white hover:bg-black'}`}>
                                         {hoveredService === index ? 'Dispatch Now' : 'Details'}
                                     </button>
                                 </div>

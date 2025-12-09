@@ -134,29 +134,29 @@ const CarBattery = () => {
                             </h2>
                             <div className="h-1 w-24 bg-blue-500 mb-8 shadow-[0_0_15px_#3b82f6]"></div>
 
-                            <div className="bg-gray-800/50 border border-gray-700 rounded-2xl p-8 shadow-2xl backdrop-blur-sm">
+                            <div className="bg-white/95 border border-gray-200 rounded-2xl p-8 shadow-2xl backdrop-blur-sm">
                                 <div className="flex justify-between items-start mb-6">
                                     <div>
-                                        <div className="text-gray-400 text-sm font-bold uppercase tracking-wider mb-1">Time Required</div>
-                                        <div className="text-white text-xl font-bold">{service.time}</div>
+                                        <div className="text-gray-500 text-sm font-bold uppercase tracking-wider mb-1">Time Required</div>
+                                        <div className="text-gray-900 text-xl font-bold">{service.time}</div>
                                     </div>
                                     <div className="text-right">
-                                        <div className="text-gray-400 text-sm font-bold uppercase tracking-wider mb-1">Service Cost</div>
-                                        <div className="text-blue-400 text-2xl font-black">{service.price}</div>
+                                        <div className="text-gray-500 text-sm font-bold uppercase tracking-wider mb-1">Service Cost</div>
+                                        <div className="text-blue-600 text-2xl font-black">{service.price}</div>
                                     </div>
                                 </div>
 
-                                <h3 className="text-text-secondary font-bold mb-4 uppercase text-sm border-b border-white/10 pb-2">Technical Specifications</h3>
+                                <h3 className="text-gray-700 font-bold mb-4 uppercase text-sm border-b border-gray-200 pb-2">Technical Specifications</h3>
                                 <ul className="space-y-3 mb-8">
                                     {service.features.map((feature, idx) => (
-                                        <li key={idx} className="flex items-center text-text-secondary">
-                                            <span className="w-5 h-5 rounded-full bg-blue-500/20 text-blue-400 flex items-center justify-center text-xs mr-3 border border-blue-500/50">⚡</span>
+                                        <li key={idx} className="flex items-center text-gray-600">
+                                            <span className="w-5 h-5 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center text-xs mr-3 border border-blue-200">⚡</span>
                                             {feature}
                                         </li>
                                     ))}
                                 </ul>
 
-                                <button className="w-full py-4 bg-gradient-to-r from-soft-highlight to-neutral-accent text-primary-bg font-black uppercase tracking-widest rounded-xl hover:from-white hover:to-gray-200 transition-all shadow-[0_0_30px_rgba(37,99,235,0.3)]">
+                                <button className="w-full py-4 bg-gradient-to-r from-blue-600 to-blue-500 text-white font-black uppercase tracking-widest rounded-xl hover:from-blue-700 hover:to-blue-600 transition-all shadow-lg">
                                     Book {service.title.split(' ')[1]}
                                 </button>
                             </div>
